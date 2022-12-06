@@ -7,15 +7,15 @@ Feature: Citizenship Functionality
 
 
   Scenario: Create Citizenship
-    When User create Citizenship with "smyr" name and "cvlk" shortname
+    When User create Citizenship with "SumeyraCivelek" name and "sc" shortname
     Then Success message should be displayed
 
 
   Scenario: Edit Citizenship
-    When User edit "smyr" citizenship to "Updatedsmyr"
+    When User edit "SumeyraCivelek" citizenship to "UpdatedSumeyraCivelek"
     Then Success message should be displayed
 
 
   Scenario: Delete Citizenship
-    When User delete "Updatedsmyr" citizenship
+    When User delete "UpdatedSumeyraCivelek" citizenship
     Then Success message should be displayed

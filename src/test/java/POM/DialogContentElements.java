@@ -60,7 +60,7 @@ public class DialogContentElements extends BasePOM {
 
     public void createCountry() {
         addButton.click();
-        nameInput.sendKeys("smyrcvlk");
+        nameInput.sendKeys("SumeyraCivelek");
         codeInput.sendKeys("sc");
         saveButton.click();
     }
@@ -73,16 +73,16 @@ public class DialogContentElements extends BasePOM {
     }
 
     public void editCountry() {
-        nameSearchInput.sendKeys("smyrcvlk");
+        nameSearchInput.sendKeys("SumeyraCivelek");
         searchButton.click();
         editButton.click();
         nameInput.clear();
-        nameInput.sendKeys("smyrcvlk");
+        nameInput.sendKeys("SumeyraCivelek");
         saveButton.click();
     }
 
     public void deleteCountry() {
-        nameSearchInput.sendKeys("smyrcvlk");
+        nameSearchInput.sendKeys("SumeyraCivelek");
         searchButton.click();
         waitUntilVisibleAndClickableThenClick(deleteButton);
         waitUntilVisibleAndClickableThenClick(deleteSubmitButton);

@@ -8,28 +8,27 @@ Feature: Fees Functionality
 
   Scenario Outline: Add Fees
     And User create Fee "<name>" and "<code>" and "<intCode>" and "<priority>"
-    Then Success message should be displayed
 
     Examples:
       | name          | code    | intCode   | priority |
-      | TestFee1 | 0109991 | paypal    | 7514     |
+      | TestFee3 | 0109991 | paypal    | 7514     |
 
 
 
   Scenario Outline: Edit Fees
     And User edit Fee "<existingFeeName>" and change it to "<newFeeName>"
-    Then Success message should be displayed
+
 
     Examples:
-      | existingFeeName | newFeeName            |
-      | TestFee1   | Updated TestFee1 |
+      | existingFeeName | newFeeName    |
+      | TestFee3  | Updated TestFee3 |
 
 
 
   Scenario Outline: Delete Fees
     And User delete Fee "<FeeName>"
-    Then Success message should be displayed
+
 
     Examples:
       | FeeName               |
-      | Updated TestFee1 |
+      | Updated TestFee3 |
